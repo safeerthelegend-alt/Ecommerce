@@ -1,0 +1,418 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men&#39;s Collection — SÉVRE</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="60711e92df48595c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1B1B',
+        'light-on-primary-container': '#858383',
+        'light-secondary': '#6C5B4D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F2DCCA',
+        'light-on-secondary-container': '#706051',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1C1B1A',
+        'light-on-tertiary-container': '#868381',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F1',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2E0',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#E0E3E3',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#C4C7C7',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F1F1EE',
+        'light-inverse-primary': '#C8C6C5',
+        'dark-primary': '#C8C6C5',
+        'dark-on-primary': '#313030',
+        'dark-primary-container': '#141414',
+        'dark-on-primary-container': '#807E7E',
+        'dark-secondary': '#D8C3B2',
+        'dark-on-secondary': '#3B2E22',
+        'dark-secondary-container': '#534437',
+        'dark-on-secondary-container': '#C6B1A1',
+        'dark-tertiary': '#CAC6C4',
+        'dark-on-tertiary': '#32302F',
+        'dark-tertiary-container': '#151413',
+        'dark-on-tertiary-container': '#817E7C',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2E0',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2E0',
+        'dark-surface-variant': '#444748',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+        'dark-inverse-surface': '#E3E2E0',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#5F5E5E',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-hover': '400ms',
+        'drawer-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Shared Navigation Shell -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <a href="../home/Homepage.html" class="font-headline text-headline-md tracking-widest uppercase text-light-on-surface">
+            <span data-design-text-token="headline-md">SÉVRE</span>
+          </a>
+        </div>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
+          <a href="../home/Homepage.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Home</span>
+          </a>
+          <a href="../mens-collection/MensCollection.html" class="font-label text-label-md uppercase text-light-on-surface border-b border-light-primary pb-0.5">
+            <span data-design-text-token="label-md">Men</span>
+          </a>
+          <a href="../womens-collection/WomensCollection.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Women</span>
+          </a>
+          <a href="../home/Homepage.html#new-arrivals" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">New Arrivals</span>
+          </a>
+          <a href="../home/Homepage.html#private-sale" class="font-label text-label-md uppercase text-light-secondary hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Sale</span>
+          </a>
+          <a href="../home/Homepage.html#about-sevre" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">About Us</span>
+          </a>
+          <a href="#footer-support" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button id="search-focus-btn" type="button" aria-label="Search Men&#39;s Collection" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">search</span>
+          </button>
+          <a href="../shopping-cart/ShoppingCart.html" aria-label="Shopping Bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+            <span id="nav-cart-count" class="absolute top-1 right-1 min-w-[16px] h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">2</span>
+          </a>
+          <a href="../checkout/Checkout.html" aria-label="Account and Checkout" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">person</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl mx-auto px-4 md:px-8 py-10 w-full">
+      <!-- Collection Header -->
+      <section class="border-b border-light-outline-variant pb-8 mb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <p class="font-label text-label-sm uppercase text-light-on-surface-variant mb-2">
+            <a href="../home/Homepage.html" class="hover:underline">Home</a> / Men&#39;s Collection
+          </p>
+          <h1 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">
+            <span data-design-text-token="display-md">Men&#39;s Collection</span>
+          </h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-2 max-w-xl">
+            <span data-design-text-token="body-md">Architectural outerwear, organic cotton shirting, tailored trousers, and modern traditional wear crafted for everyday poise.</span>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="relative">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+            <input id="men-search" type="search" placeholder="Filter by piece..." class="bg-light-surface-container-lowest border border-light-outline-variant pl-9 pr-3 py-2 text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant rounded-none focus:border-light-primary focus:ring-0 w-52">
+          </div>
+          <select id="men-sort" aria-label="Sort products" class="bg-light-surface-container-lowest border border-light-outline-variant px-3 py-2 text-body-sm text-light-on-surface rounded-none focus:border-light-primary focus:ring-0">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Category Filter Strip (All 8 Requested Men's Categories) -->
+      <section aria-label="Men&#39;s Categories" class="mb-8">
+        <div id="men-category-strip" class="flex flex-wrap items-center gap-2">
+          <!-- Rendered by JS -->
+        </div>
+        <p id="men-count-label" class="font-body text-body-sm text-light-on-surface-variant mt-4 tabular-nums"></p>
+      </section>
+
+      <!-- Product Grid -->
+      <section id="men-product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <!-- Rendered by JS -->
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="footer-support" class="bg-light-primary text-light-on-primary pt-16 pb-10 border-t border-light-outline-variant mt-12">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-light-primary-container">
+          <div class="flex flex-col gap-4">
+            <span class="font-headline text-headline-md tracking-widest uppercase">SÉVRE</span>
+            <p class="font-body text-body-sm text-light-inverse-primary max-w-xs">
+              Contemporary menswear and womenswear house dedicated to architectural tailoring and enduring natural fabrics.
+            </p>
+          </div>
+          <div class="flex flex-col gap-3">
+            <h3 class="font-label text-label-md uppercase text-light-on-primary">Navigation</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-sm text-light-inverse-primary">
+              <li><a href="../home/Homepage.html" class="hover:text-light-on-primary">Home</a></li>
+              <li><a href="../mens-collection/MensCollection.html" class="hover:text-light-on-primary">Men&#39;s Collection</a></li>
+              <li><a href="../womens-collection/WomensCollection.html" class="hover:text-light-on-primary">Women&#39;s Collection</a></li>
+              <li><a href="../shopping-cart/ShoppingCart.html" class="hover:text-light-on-primary">Shopping Bag</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-3">
+            <h3 class="font-label text-label-md uppercase text-light-on-primary">Categories</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-sm text-light-inverse-primary">
+              <li><a href="../mens-collection/MensCollection.html" class="hover:text-light-on-primary">Men — Jackets &amp; Tailoring</a></li>
+              <li><a href="../mens-collection/MensCollection.html" class="hover:text-light-on-primary">Men — Traditional Wear</a></li>
+              <li><a href="../womens-collection/WomensCollection.html" class="hover:text-light-on-primary">Women — Dresses &amp; Silk</a></li>
+              <li><a href="../womens-collection/WomensCollection.html" class="hover:text-light-on-primary">Women — Skirts &amp; Knitwear</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-3">
+            <h3 class="font-label text-label-md uppercase text-light-on-primary">Client Concierge</h3>
+            <p class="font-body text-body-sm text-light-inverse-primary">concierge@sevre.studio</p>
+            <p class="font-body text-body-sm text-light-inverse-primary">Mon–Fri, 09:00–18:00 CET</p>
+          </div>
+        </div>
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-sm text-light-inverse-primary">
+          <p>© 2026 SÉVRE Atelier. All rights reserved.</p>
+          <div class="flex items-center gap-6">
+            <a href="#privacy" class="hover:text-light-on-primary">Privacy Policy</a>
+            <a href="#terms" class="hover:text-light-on-primary">Terms &amp; Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast-banner" class="hidden fixed bottom-6 right-6 z-50 bg-light-primary text-light-on-primary px-6 py-3.5 border border-light-outline-variant font-label text-label-md uppercase"></div>
+
+  <script data-stitch-original-script="1a8c3df1412adf80===../../images/men_jacket.jpg|||27c616e71652fe5c===../../images/men_shirt.jpg|||bae425a9da256f80===../../images/men_hoodie.jpg|||abcc3d25e493b4c8===../../images/men_traditional.jpg|||9f99b424b9f6f590===../../images/collection_knitwear.jpg|||1a8c3df1412adf80===../../images/men_jacket.jpg|||bae425a9da256f80===../../images/men_hoodie.jpg|||9f99b424b9f6f590===../../images/collection_knitwear.jpg">
+    const MEN_CATEGORIES = ['All', 'T-Shirts', 'Shirts', 'Jeans', 'Trousers', 'Hoodies', 'Jackets', 'Traditional Wear', 'Accessories'];
+    const MEN_PRODUCTS = [
+      { id: 'm-jkt-01', name: 'Cropped Wool Atelier Jacket', category: 'Jackets', price: 78500, originalPrice: null, rating: 4.8, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCcc4oIxtUBG2J4pR96HjuXzRVa9eB0kpSEUa0r-HL7VgiPWeXeNJNHRTukko-wFj4rjEUnW2DqX06igkxRss3HRWjyRZ9bX95hCy11GMiHpiweo4evU37z-290G8k9w4P5r30FEJ0-5Ts01BmaLEBCvh4bWL9KbPXv91dlHwPEGD52TpqzRSm9TeKjyFWCYcLbMHS-aRIg_Rt5IAbpVsbW1YPH_0FnkPzT9WyBee3jurXSow', sizes: ['S','M','L','XL'], colors: [{name:'Obsidian',hex:'#141414'},{name:'Slate',hex:'#444748'}] },
+      { id: 'm-sht-01', name: 'Organic Cotton Poplin Overshirt', category: 'Shirts', price: 37800, originalPrice: null, rating: 4.7, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDgi1_YtNskIYA--w4XjnnT_qggzQ8JAYK_hwJCMt_j_2m8wB57tz7R27k_jagAq8MzsPNeS-TWXwO16sas2gwKZa6WSO_z7t2ML35v6nmPIY2-D4TdIcOng9LPo2NS5hko_xAKRx0FRNAKkOxvtznS9XR-jCcNSUxOMo5i3BdHmwLdk_g3pUJuWo190XNFKk56Ee2HF43P-kUtH5mcCXm_v3pEVMVoNXeJ2zPo3fSqL7J6', sizes: ['S','M','L','XL'], colors: [{name:'Ivory',hex:'#FAF9F6'},{name:'Charcoal',hex:'#313030'}] },
+      { id: 'm-hd-01', name: 'Heavyweight Loopback Hoodie', category: 'Hoodies', price: 40500, originalPrice: 49000, rating: 4.8, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA24VpDQqU9GjE00XNYIFRlL8TxeTnUnsBv7IADC7dy5j4PfkMvA9PC9o3R7MgC-fyU-FPYclaOxWFLYUZOhqMo8NqKodYwq-VLmfByNjYujZATah03-ugX1oN6in9Ke-9gynwIikmAZkNdDcosdCKap62GxUmACGXg6qPHr1QnHKTZoikoFFzoW89uO2g2QIuSsjQhRwtRrcW1GzJfXY6pweIbeOsJP4ZP0PwVBXpycX3A7g', sizes: ['S','M','L','XL'], colors: [{name:'Stone',hex:'#C4C7C7'},{name:'Black',hex:'#141414'}] },
+      { id: 'm-trd-01', name: 'Linen Mandarin Collar Kurta', category: 'Traditional Wear', price: 51800, originalPrice: null, rating: 4.9, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDIZv9oN6O0r7r2MGlir3ojpR76KLn-n_hcSwM7ATlDnAsflHK_5Fhkr3RrrX0kwo83KNDlHcAos_3d7gBCyj68hC0eNPiNQoRnf5gDswq8V-ICFCsPi6mhQYAEqu0zLwY55PBsga3amo2q9B7ZHjeOMg1MqD7-mUGdyEtdyAOlxuVciiZp8AKSP7K7w2KG5eWI6EJjvzN5iLtKhWf0IoWdBKSzY4tJZV7CeoQnjjti6wWc_ZwEGtJB', sizes: ['S','M','L','XL'], colors: [{name:'Cream',hex:'#F4F3F1'},{name:'Taupe',hex:'#6C5B4D'}] },
+      { id: 'm-tee-01', name: 'Supima Crewneck Tee', category: 'T-Shirts', price: 18200, originalPrice: null, rating: 4.6, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAEWo39ZkR8gkX_o7eOyMnXR_NtUjmUwf5bAHhVSUbfkz4ZEB4SgrT9m9EtWrQjgDiY5PqZn92J80i1ZEfXLbb3UCJGZRKIOW9hfH4L_sEE-InVF2vOgAn7UUmwyCTZM2G7Nsyl42vttmvg-SGfXanRsQPqD7Xbra6mehi9aUK09rbFyVC7J_fbA7jJaokZldyYZu4CaEraXN5mlu4Oj2jN7xR4kzPILl59VGzk-NsjFqoFWKnmVwbdNaQamZo', sizes: ['S','M','L','XL'], colors: [{name:'Ivory',hex:'#FAF9F6'},{name:'Black',hex:'#141414'}] },
+      { id: 'm-trs-01', name: 'Pleated Virgin Wool Trousers', category: 'Trousers', price: 54500, originalPrice: 64500, rating: 4.9, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCcc4oIxtUBG2J4pR96HjuXzRVa9eB0kpSEUa0r-HL7VgiPWeXeNJNHRTukko-wFj4rjEUnW2DqX06igkxRss3HRWjyRZ9bX95hCy11GMiHpiweo4evU37z-290G8k9w4P5r30FEJ0-5Ts01BmaLEBCvh4bWL9KbPXv91dlHwPEGD52TpqzRSm9TeKjyFWCYcLbMHS-aRIg_Rt5IAbpVsbW1YPH_0FnkPzT9WyBee3jurXSow', sizes: ['30','32','34','36'], colors: [{name:'Charcoal',hex:'#313030'},{name:'Sand',hex:'#D8C3B2'}] },
+      { id: 'm-jns-01', name: 'Selvedge Straight Raw Denim', category: 'Jeans', price: 49000, originalPrice: null, rating: 4.7, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA24VpDQqU9GjE00XNYIFRlL8TxeTnUnsBv7IADC7dy5j4PfkMvA9PC9o3R7MgC-fyU-FPYclaOxWFLYUZOhqMo8NqKodYwq-VLmfByNjYujZATah03-ugX1oN6in9Ke-9gynwIikmAZkNdDcosdCKap62GxUmACGXg6qPHr1QnHKTZoikoFFzoW89uO2g2QIuSsjQhRwtRrcW1GzJfXY6pweIbeOsJP4ZP0PwVBXpycX3A7g', sizes: ['30','32','34','36'], colors: [{name:'Obsidian',hex:'#141414'}] },
+      { id: 'm-acc-01', name: 'Brushed Cashmere Scarf', category: 'Accessories', price: 32200, originalPrice: null, rating: 4.9, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAEWo39ZkR8gkX_o7eOyMnXR_NtUjmUwf5bAHhVSUbfkz4ZEB4SgrT9m9EtWrQjgDiY5PqZn92J80i1ZEfXLbb3UCJGZRKIOW9hfH4L_sEE-InVF2vOgAn7UUmwyCTZM2G7Nsyl42vttmvg-SGfXanRsQPqD7Xbra6mehi9aUK09rbFyVC7J_fbA7jJaokZldyYZu4CaEraXN5mlu4Oj2jN7xR4kzPILl59VGzk-NsjFqoFWKnmVwbdNaQamZo', sizes: ['One Size'], colors: [{name:'Camel',hex:'#C8B9A6'},{name:'Charcoal',hex:'#313030'}] }
+    ];
+
+    function formatPKR(n) { return 'PKR ' + Number(n).toLocaleString('en-PK'); }
+
+    let selectedCat = 'All';
+    let searchQuery = '';
+    let sortMode = 'featured';
+
+    function getStore(k, f) { try { const r = localStorage.getItem(k); return r ? JSON.parse(r) : f; } catch(e) { return f; } }
+    function setStore(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} }
+    let cart = getStore('sevre_cart_pkr', []);
+    let wishlist = getStore('sevre_wishlist', []);
+
+    function showToast(msg) {
+      const el = document.getElementById('toast-banner');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__t);
+      window.__t = setTimeout(() => el.classList.add('hidden'), 2200);
+    }
+
+    function updateCartBadge() {
+      document.getElementById('nav-cart-count').textContent = cart.reduce((a, b) => a + b.qty, 0);
+    }
+
+    function addToCart(id) {
+      const p = MEN_PRODUCTS.find(x => x.id === id);
+      if (!p) return;
+      const sz = p.sizes[1] || p.sizes[0];
+      const ex = cart.find(x => x.id === p.id && x.size === sz);
+      if (ex) ex.qty += 1;
+      else cart.push({ id: p.id, name: p.name, price: p.price, size: sz, color: p.colors[0].name, qty: 1, img: p.img });
+      setStore('sevre_cart_pkr', cart);
+      updateCartBadge();
+      showToast('Added ' + p.name + ' to Bag');
+    }
+
+    function toggleWishlist(id) {
+      const i = wishlist.indexOf(id);
+      if (i >= 0) { wishlist.splice(i, 1); showToast('Removed from Wishlist'); }
+      else { wishlist.push(id); showToast('Saved to Wishlist'); }
+      setStore('sevre_wishlist', wishlist);
+      renderProducts();
+    }
+
+    function renderCategories() {
+      document.getElementById('men-category-strip').innerHTML = MEN_CATEGORIES.map(c => `
+        <button type="button" onclick="selectCategory('${c}')" class="px-4 py-2 border font-label text-label-sm uppercase transition-colors duration-state-change ${selectedCat === c ? 'bg-light-primary text-light-on-primary border-light-primary' : 'bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant hover:border-light-primary'}">
+          ${c}
+        </button>
+      `).join('');
+    }
+
+    function selectCategory(c) {
+      selectedCat = c;
+      renderCategories();
+      renderProducts();
+    }
+
+    function renderProducts() {
+      let list = MEN_PRODUCTS.filter(p => (selectedCat === 'All' || p.category === selectedCat) && p.name.toLowerCase().includes(searchQuery));
+      if (sortMode === 'price-asc') list.sort((a, b) => a.price - b.price);
+      if (sortMode === 'price-desc') list.sort((a, b) => b.price - a.price);
+      if (sortMode === 'rating') list.sort((a, b) => b.rating - a.rating);
+
+      document.getElementById('men-count-label').textContent = `Showing ${list.length} piece${list.length === 1 ? '' : 's'} in ${selectedCat}`;
+      const grid = document.getElementById('men-product-grid');
+      if (!list.length) {
+        grid.innerHTML = `<div class="col-span-full py-16 text-center border border-light-outline-variant bg-light-surface-container-lowest"><p class="font-headline text-headline-md text-light-on-surface">No pieces found</p><p class="font-body text-body-md text-light-on-surface-variant mt-1">Try clearing your search or selecting All categories.</p></div>`;
+        return;
+      }
+      grid.innerHTML = list.map(p => {
+        const wished = wishlist.includes(p.id);
+        return `
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between h-full">
+            <div>
+              <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+                <a href="../product-details/ProductDetails.html?id=${p.id}" class="block w-full h-full">
+                  <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                </a>
+                <button type="button" onclick="toggleWishlist('${p.id}')" aria-label="Wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest/90 flex items-center justify-center text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px]" ${wished ? 'style="font-variation-settings: \'FILL\' 1;"' : ''}>favorite</span>
+                </button>
+              </div>
+              <div class="p-4 flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="font-body text-body-sm text-light-on-surface-variant">${p.category}</span>
+                  <span class="inline-flex items-center gap-1 font-body text-body-sm tabular-nums"><span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>${p.rating}</span>
+                </div>
+                <a href="../product-details/ProductDetails.html?id=${p.id}" class="font-title text-title-md text-light-on-surface hover:underline">${p.name}</a>
+                <div class="flex items-center gap-2 tabular-nums">
+                  <span class="font-body text-body-md font-semibold">${formatPKR(p.price)}</span>
+                  ${p.originalPrice ? `<span class="font-body text-body-sm text-light-on-surface-variant line-through">${formatPKR(p.originalPrice)}</span>` : ''}
+                </div>
+                <div class="flex items-center justify-between pt-1">
+                  <div class="flex items-center gap-1.5">${p.colors.map(c => `<span title="${c.name}" class="w-3.5 h-3.5 rounded-full border border-light-outline-variant" style="background-color:${c.hex}"></span>`).join('')}</div>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">${p.sizes.join(' · ')}</span>
+                </div>
+              </div>
+            </div>
+            <div class="p-4 pt-0">
+              <button type="button" onclick="addToCart('${p.id}')" class="w-full bg-light-primary text-light-on-primary py-2.5 font-label text-label-md uppercase hover:bg-light-primary-container transition-colors duration-state-change">Add to Bag</button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('men-search').addEventListener('input', (e) => { searchQuery = e.target.value.trim().toLowerCase(); renderProducts(); });
+    document.getElementById('men-sort').addEventListener('change', (e) => { sortMode = e.target.value; renderProducts(); });
+    document.getElementById('search-focus-btn').addEventListener('click', () => document.getElementById('men-search').focus());
+
+    updateCartBadge();
+    renderCategories();
+    renderProducts();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "SÉVRE — Modern Luxury Fashion",
+  "description": "Contemporary menswear and womenswear house dedicated to architectural tailoring and enduring natural fabrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

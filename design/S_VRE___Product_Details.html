@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — SÉVRE</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="60711e92df48595c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1B1B',
+        'light-on-primary-container': '#858383',
+        'light-secondary': '#6C5B4D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F2DCCA',
+        'light-on-secondary-container': '#706051',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1C1B1A',
+        'light-on-tertiary-container': '#868381',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F1',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2E0',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#E0E3E3',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#C4C7C7',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F1F1EE',
+        'light-inverse-primary': '#C8C6C5',
+        'dark-primary': '#C8C6C5',
+        'dark-on-primary': '#313030',
+        'dark-primary-container': '#141414',
+        'dark-on-primary-container': '#807E7E',
+        'dark-secondary': '#D8C3B2',
+        'dark-on-secondary': '#3B2E22',
+        'dark-secondary-container': '#534437',
+        'dark-on-secondary-container': '#C6B1A1',
+        'dark-tertiary': '#CAC6C4',
+        'dark-on-tertiary': '#32302F',
+        'dark-tertiary-container': '#151413',
+        'dark-on-tertiary-container': '#817E7C',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2E0',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2E0',
+        'dark-surface-variant': '#444748',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+        'dark-inverse-surface': '#E3E2E0',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#5F5E5E',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-hover': '400ms',
+        'drawer-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Shared Navigation Shell -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <a href="../home/Homepage.html" class="font-headline text-headline-md tracking-widest uppercase text-light-on-surface">
+            <span data-design-text-token="headline-md">SÉVRE</span>
+          </a>
+        </div>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
+          <a href="../home/Homepage.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface">Home</a>
+          <a href="../mens-collection/MensCollection.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface">Men</a>
+          <a href="../womens-collection/WomensCollection.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface">Women</a>
+          <a href="../home/Homepage.html#new-arrivals" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface">New Arrivals</a>
+          <a href="../home/Homepage.html#private-sale" class="font-label text-label-md uppercase text-light-secondary hover:text-light-on-surface">Sale</a>
+          <a href="../home/Homepage.html#about-sevre" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface">About Us</a>
+          <a href="#footer-support" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="../shopping-cart/ShoppingCart.html" aria-label="Shopping Bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+            <span id="nav-cart-count" class="absolute top-1 right-1 min-w-[16px] h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">2</span>
+          </a>
+          <a href="../checkout/Checkout.html" aria-label="Account and Checkout" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]">person</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl mx-auto px-4 md:px-8 py-10 w-full">
+      <nav aria-label="Breadcrumb" class="font-label text-label-sm uppercase text-light-on-surface-variant mb-8">
+        <a href="../home/Homepage.html" class="hover:underline">Home</a> /
+        <a href="../womens-collection/WomensCollection.html" class="hover:underline">Collection</a> /
+        <span id="pd-breadcrumb-name" class="text-light-on-surface">Double-Faced Wool Overcoat</span>
+      </nav>
+
+      <!-- Main Product Grid -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-16 border-b border-light-outline-variant">
+        <!-- Gallery (7 cols) -->
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-12 gap-4">
+          <div id="pd-thumbs" class="sm:col-span-2 flex sm:flex-col gap-3 order-2 sm:order-1">
+            <!-- Rendered by JS -->
+          </div>
+          <div class="sm:col-span-10 order-1 sm:order-2 aspect-[3/4] bg-light-surface-container-low border border-light-outline-variant overflow-hidden">
+            <img id="pd-main-img" src="https://lh3.googleusercontent.com/aida/ALJJyrB1poRKzjLRXdgduE4jblu4YJNKvCnZ-QTobI4A9s-uAAr2LwoQd4F8JHXxtoCfuvoucrTjP3Tjw_jyRI30rPzOYjRCQ0MKdRoLFB39hOzziH5hjsnRIK5cVsEIi8vRPu4-J-m66YrS2B5e1TfcgaaCGvg_f30m5W8mXlmCzHMMeQUBh04728O745se0b7nIrgsaBv38v1ZQs6gFuspSJGMrNtkc7n7460mLnyL-AJ6KIxELA0o1kI216hs6caa" alt="Product view" class="w-full h-full object-cover" data-stitch-original-src="d5293755d88a1d48===../../images/collection_outerwear.jpg">
+          </div>
+        </div>
+
+        <!-- Product Info & Controls (5 cols) -->
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <div class="flex flex-col gap-2 border-b border-light-outline-variant pb-5">
+            <div class="flex items-center justify-between">
+              <span id="pd-category" class="font-label text-label-sm uppercase text-light-on-surface-variant">Jackets &amp; Coats</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">SKU: SV-AW26-01</span>
+            </div>
+            <h1 id="pd-title" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">Double-Faced Wool Overcoat</h1>
+            <div class="flex items-center gap-3 pt-1 tabular-nums">
+              <span id="pd-price" class="font-title text-title-lg text-light-on-surface">PKR 95,000</span>
+              <span id="pd-original-price" class="font-body text-body-md text-light-on-surface-variant line-through">PKR 118,000</span>
+              <span class="bg-light-secondary-container text-light-on-secondary-container px-2.5 py-0.5 font-label text-label-sm uppercase">Save 19%</span>
+            </div>
+            <div class="flex items-center gap-2 pt-1">
+              <div class="flex items-center text-light-on-surface">
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">4.9 (48 Verified Reviews)</span>
+            </div>
+          </div>
+
+          <p id="pd-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Cut from double-faced Italian virgin wool for weightless warmth, this architectural overcoat features softly dropped shoulders, horn button closures, and deep welt pockets.
+          </p>
+
+          <!-- Color Selector -->
+          <div>
+            <p class="font-label text-label-md uppercase text-light-on-surface mb-2.5">Color: <span id="pd-selected-color" class="text-light-on-surface-variant">Camel</span></p>
+            <div id="pd-color-options" class="flex items-center gap-3"></div>
+          </div>
+
+          <!-- Size Selector -->
+          <div>
+            <div class="flex items-center justify-between mb-2.5">
+              <p class="font-label text-label-md uppercase text-light-on-surface">Select Size</p>
+              <span class="font-body text-body-sm text-light-on-surface-variant underline">Size Guide</span>
+            </div>
+            <div id="pd-size-options" class="grid grid-cols-4 gap-2"></div>
+          </div>
+
+          <!-- Quantity + Actions -->
+          <div class="flex flex-col gap-3 pt-2">
+            <div class="flex items-center gap-3">
+              <div class="flex items-center border border-light-outline-variant bg-light-surface-container-lowest">
+                <button type="button" id="qty-dec" aria-label="Decrease quantity" class="w-11 h-12 flex items-center justify-center hover:bg-light-surface-container">
+                  <span class="material-symbols-outlined text-[18px]">remove</span>
+                </button>
+                <span id="pd-qty" class="w-10 text-center font-body text-body-md font-semibold tabular-nums">1</span>
+                <button type="button" id="qty-inc" aria-label="Increase quantity" class="w-11 h-12 flex items-center justify-center hover:bg-light-surface-container">
+                  <span class="material-symbols-outlined text-[18px]">add</span>
+                </button>
+              </div>
+              <button type="button" id="pd-add-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 h-12 bg-light-primary text-light-on-primary font-label text-label-lg uppercase hover:bg-light-primary-container transition-colors duration-state-change">
+                Add to Bag
+              </button>
+            </div>
+            <button type="button" id="pd-buy-now-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full h-12 bg-light-surface-container-lowest text-light-on-surface border border-light-primary font-label text-label-lg uppercase hover:bg-light-surface-container transition-colors duration-state-change">
+              Buy Now
+            </button>
+          </div>
+
+          <!-- Tabs: Product Details & Customer Reviews -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="pt-4">
+            <div role="tablist" aria-label="Product Information" class="flex items-center gap-8 border-b border-light-outline-variant">
+              <button role="tab" id="tab-details" aria-selected="true" aria-controls="panel-details" class="pd-tab pb-3 border-b-2 border-light-primary text-light-on-surface font-label text-label-md uppercase">Product Details</button>
+              <button role="tab" id="tab-reviews" aria-selected="false" aria-controls="panel-reviews" class="pd-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant font-label text-label-md uppercase hover:text-light-on-surface">Customer Reviews (3)</button>
+            </div>
+
+            <div role="tabpanel" id="panel-details" aria-labelledby="tab-details" class="pt-4">
+              <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface-variant list-disc pl-5">
+                <li>100% RWS-certified Italian virgin wool (620 gsm)</li>
+                <li>Relaxed tailored silhouette; take your normal size</li>
+                <li>Horn button closure and internal chest pocket</li>
+                <li>Dry clean only; shipped in organic cotton garment bag</li>
+              </ul>
+            </div>
+
+            <div role="tabpanel" id="panel-reviews" aria-labelledby="tab-reviews" class="pt-4 hidden">
+              <div class="flex flex-col gap-4">
+                <div class="border-b border-light-outline-variant pb-3">
+                  <p class="font-title text-title-md text-light-on-surface">Claire D. — 5/5</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Impeccable drape and warm without feeling heavy. The camel tone matches every neutral in my wardrobe.</p>
+                </div>
+                <div>
+                  <p class="font-title text-title-md text-light-on-surface">Marcus L. — 5/5</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Bought as a gift and the tailoring details are remarkable.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Related Products -->
+      <section class="pt-14">
+        <h2 class="font-headline text-headline-lg text-light-on-surface mb-8">Related Pieces</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <a href="../product-details/ProductDetails.html?id=w-blz-01" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col">
+            <div class="aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDGbz1k9mW8MhiexKcMdYVH3JuXaHxClExpL9rKLiJBUibaM8SUfrYZEB4FwiAzF8nZl7mQF6XbSTc8afOYdWVSWhBQzUppnY2bY1zLTm1MK9zoh2IO7Ots0xFVlY6B3G3iQZmZjRhWxUpjP5k_iSiJ863Kq8-cfxb756nDPMBBbBGjYv0xysvwRXD5KruKIkdbW7nMke07oviMRgBf8Tz6PYfyCJNzznyhUduHyqWDGeoAI4HS" alt="Structured Double-Breasted Blazer" class="w-full h-full object-cover transition-transform duration-image-hover group-hover:scale-105" data-stitch-original-src="a92044df5b730681===../../images/women_blazer.jpg">
+            </div>
+            <div class="p-4">
+              <p class="font-title text-title-md text-light-on-surface">Structured Double-Breasted Blazer</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums mt-1">PKR 82,500</p>
+            </div>
+          </a>
+          <a href="../product-details/ProductDetails.html?id=w-drs-01" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col">
+            <div class="aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3-66xMqllfOjgejpls_oD8nMi9Cxm4GxYwoRfM8H9piooxiqCiE8x0SLLtjo0IAC6mJqD137OQXsJzyXyejHBncSoi9fqguS6q4V1EvapuX2YINVAPGPOBxOqtBjba_kRPt-q-x09Fmr-TiY8tMzjswWMcy-iOUPHC3hXtMoekstyjdq9oIIEaCVLffAZpyCKB_GNfejaMm7E6I0TxNjmoCyhny_EwKSqcYGQEOC603R25LI" alt="Champagne Bias Silk Slip Dress" class="w-full h-full object-cover transition-transform duration-image-hover group-hover:scale-105" data-stitch-original-src="9c2e82d5795fce75===../../images/women_dress.jpg">
+            </div>
+            <div class="p-4">
+              <p class="font-title text-title-md text-light-on-surface">Champagne Bias Silk Slip Dress</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums mt-1">PKR 58,900</p>
+            </div>
+          </a>
+          <a href="../product-details/ProductDetails.html?id=w-skt-01" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col">
+            <div class="aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwHtHJJ1aFP_YsBYbX-KNPZAaN_-XB_3y-KfPSusc8f7D8SMrVVUrcqwFvdZjfwCA8NsTzHyVTdFzpLWtwEf7PemOd1MA88IvmmWaFp1ut6pqueLhQ2YWvhtC9FQ1cyVhMzhy_Q2Z9w5zS1eXvuOeMElOxvzUyNd7Zw0C0p9sGSStiwj7Rzw5xCoNvGiegOvWFJJEt9lzZxP2uMx5GkHJcT97t76pY1L8Th2LUpGCnVockO7c" alt="Pleated Sand Midi Skirt" class="w-full h-full object-cover transition-transform duration-image-hover group-hover:scale-105" data-stitch-original-src="700b8b453d4ebae5===../../images/women_skirt.jpg">
+            </div>
+            <div class="p-4">
+              <p class="font-title text-title-md text-light-on-surface">Pleated Sand Midi Skirt</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums mt-1">PKR 46,200</p>
+            </div>
+          </a>
+          <a href="../product-details/ProductDetails.html?id=m-jkt-01" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col">
+            <div class="aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcc4oIxtUBG2J4pR96HjuXzRVa9eB0kpSEUa0r-HL7VgiPWeXeNJNHRTukko-wFj4rjEUnW2DqX06igkxRss3HRWjyRZ9bX95hCy11GMiHpiweo4evU37z-290G8k9w4P5r30FEJ0-5Ts01BmaLEBCvh4bWL9KbPXv91dlHwPEGD52TpqzRSm9TeKjyFWCYcLbMHS-aRIg_Rt5IAbpVsbW1YPH_0FnkPzT9WyBee3jurXSow" alt="Cropped Wool Atelier Jacket" class="w-full h-full object-cover transition-transform duration-image-hover group-hover:scale-105" data-stitch-original-src="1a8c3df1412adf80===../../images/men_jacket.jpg">
+            </div>
+            <div class="p-4">
+              <p class="font-title text-title-md text-light-on-surface">Cropped Wool Atelier Jacket</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums mt-1">PKR 78,500</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="footer-support" class="bg-light-primary text-light-on-primary pt-16 pb-10 border-t border-light-outline-variant mt-12">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-sm text-light-inverse-primary">
+        <span class="font-headline text-headline-md tracking-widest uppercase text-light-on-primary">SÉVRE</span>
+        <p>© 2026 SÉVRE Atelier. Concierge: concierge@sevre.studio</p>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast-banner" class="hidden fixed bottom-6 right-6 z-50 bg-light-primary text-light-on-primary px-6 py-3.5 border border-light-outline-variant font-label text-label-md uppercase"></div>
+
+  <script data-stitch-original-script="d5293755d88a1d48===../../images/collection_outerwear.jpg|||a92044df5b730681===../../images/women_blazer.jpg|||9f99b424b9f6f590===../../images/collection_knitwear.jpg|||d5293755d88a1d48===../../images/collection_outerwear.jpg">
+    const GALLERY = ['https://lh3.googleusercontent.com/aida/ALJJyrB1poRKzjLRXdgduE4jblu4YJNKvCnZ-QTobI4A9s-uAAr2LwoQd4F8JHXxtoCfuvoucrTjP3Tjw_jyRI30rPzOYjRCQ0MKdRoLFB39hOzziH5hjsnRIK5cVsEIi8vRPu4-J-m66YrS2B5e1TfcgaaCGvg_f30m5W8mXlmCzHMMeQUBh04728O745se0b7nIrgsaBv38v1ZQs6gFuspSJGMrNtkc7n7460mLnyL-AJ6KIxELA0o1kI216hs6caa', 'https://lh3.googleusercontent.com/aida/ALJJyrDGbz1k9mW8MhiexKcMdYVH3JuXaHxClExpL9rKLiJBUibaM8SUfrYZEB4FwiAzF8nZl7mQF6XbSTc8afOYdWVSWhBQzUppnY2bY1zLTm1MK9zoh2IO7Ots0xFVlY6B3G3iQZmZjRhWxUpjP5k_iSiJ863Kq8-cfxb756nDPMBBbBGjYv0xysvwRXD5KruKIkdbW7nMke07oviMRgBf8Tz6PYfyCJNzznyhUduHyqWDGeoAI4HS', 'https://lh3.googleusercontent.com/aida/ALJJyrAEWo39ZkR8gkX_o7eOyMnXR_NtUjmUwf5bAHhVSUbfkz4ZEB4SgrT9m9EtWrQjgDiY5PqZn92J80i1ZEfXLbb3UCJGZRKIOW9hfH4L_sEE-InVF2vOgAn7UUmwyCTZM2G7Nsyl42vttmvg-SGfXanRsQPqD7Xbra6mehi9aUK09rbFyVC7J_fbA7jJaokZldyYZu4CaEraXN5mlu4Oj2jN7xR4kzPILl59VGzk-NsjFqoFWKnmVwbdNaQamZo'];
+    const COLORS = [{name:'Camel',hex:'#C8B9A6'},{name:'Obsidian',hex:'#141414'},{name:'Stone',hex:'#C4C7C7'}];
+    const SIZES = ['XS','S','M','L'];
+    let selectedColor = 'Camel';
+    let selectedSize = 'M';
+    let qty = 1;
+
+    function getStore(k, f) { try { const r = localStorage.getItem(k); return r ? JSON.parse(r) : f; } catch(e) { return f; } }
+    function setStore(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} }
+    let cart = getStore('sevre_cart_pkr', []);
+
+    function updateCartBadge() {
+      document.getElementById('nav-cart-count').textContent = cart.reduce((a, b) => a + b.qty, 0);
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast-banner');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__t);
+      window.__t = setTimeout(() => el.classList.add('hidden'), 2200);
+    }
+
+    // Render Gallery Thumbnails
+    document.getElementById('pd-thumbs').innerHTML = GALLERY.map((src, i) => `
+      <button type="button" onclick="selectImage('${src}', this)" class="pd-thumb aspect-[3/4] w-20 sm:w-full border ${i===0 ? 'border-light-primary' : 'border-light-outline-variant'} bg-light-surface-container-low overflow-hidden">
+        <img src="${src}" alt="Thumbnail ${i+1}" class="w-full h-full object-cover">
+      </button>
+    `).join('');
+
+    function selectImage(src, btn) {
+      document.getElementById('pd-main-img').src = src;
+      document.querySelectorAll('.pd-thumb').forEach(b => b.classList.replace('border-light-primary', 'border-light-outline-variant'));
+      btn.classList.replace('border-light-outline-variant', 'border-light-primary');
+    }
+
+    // Render Colors
+    function renderColors() {
+      document.getElementById('pd-color-options').innerHTML = COLORS.map(c => `
+        <button type="button" onclick="selectedColor='${c.name}';document.getElementById('pd-selected-color').textContent='${c.name}';renderColors();" aria-label="${c.name}" class="w-8 h-8 rounded-full border-2 ${selectedColor === c.name ? 'border-light-primary ring-2 ring-offset-2 ring-light-primary' : 'border-light-outline-variant'}" style="background-color:${c.hex}"></button>
+      `).join('');
+    }
+
+    // Render Sizes
+    function renderSizes() {
+      document.getElementById('pd-size-options').innerHTML = SIZES.map(s => `
+        <button type="button" onclick="selectedSize='${s}';renderSizes();" class="py-2.5 border font-label text-label-md uppercase ${selectedSize === s ? 'bg-light-primary text-light-on-primary border-light-primary' : 'bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant hover:border-light-primary'}">${s}</button>
+      `).join('');
+    }
+
+    document.getElementById('qty-dec').addEventListener('click', () => { if (qty > 1) { qty -= 1; document.getElementById('pd-qty').textContent = qty; } });
+    document.getElementById('qty-inc').addEventListener('click', () => { qty += 1; document.getElementById('pd-qty').textContent = qty; });
+
+    function addCurrentToBag() {
+      const ex = cart.find(x => x.id === 'w-coat-01' && x.size === selectedSize && x.color === selectedColor);
+      if (ex) ex.qty += qty;
+      else cart.push({ id: 'w-coat-01', name: 'Double-Faced Wool Overcoat', price: 95000, size: selectedSize, color: selectedColor, qty, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB1poRKzjLRXdgduE4jblu4YJNKvCnZ-QTobI4A9s-uAAr2LwoQd4F8JHXxtoCfuvoucrTjP3Tjw_jyRI30rPzOYjRCQ0MKdRoLFB39hOzziH5hjsnRIK5cVsEIi8vRPu4-J-m66YrS2B5e1TfcgaaCGvg_f30m5W8mXlmCzHMMeQUBh04728O745se0b7nIrgsaBv38v1ZQs6gFuspSJGMrNtkc7n7460mLnyL-AJ6KIxELA0o1kI216hs6caa' });
+      setStore('sevre_cart_pkr', cart);
+      updateCartBadge();
+    }
+
+    document.getElementById('pd-add-btn').addEventListener('click', () => {
+      addCurrentToBag();
+      showToast('Added ' + qty + ' × Double-Faced Wool Overcoat (' + selectedSize + ') to Bag');
+    });
+
+    document.getElementById('pd-buy-now-btn').addEventListener('click', () => {
+      addCurrentToBag();
+      window.location.href = '../checkout/Checkout.html';
+    });
+
+    // Tabs
+    document.querySelectorAll('.pd-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.pd-tab').forEach(t => {
+          t.setAttribute('aria-selected', 'false');
+          t.className = 'pd-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant font-label text-label-md uppercase hover:text-light-on-surface';
+        });
+        tab.setAttribute('aria-selected', 'true');
+        tab.className = 'pd-tab pb-3 border-b-2 border-light-primary text-light-on-surface font-label text-label-md uppercase';
+        document.getElementById('panel-details').classList.toggle('hidden', tab.id !== 'tab-details');
+        document.getElementById('panel-reviews').classList.toggle('hidden', tab.id !== 'tab-reviews');
+      });
+    });
+
+    renderColors();
+    renderSizes();
+    updateCartBadge();
+  </script>
+
+
+</body></html>

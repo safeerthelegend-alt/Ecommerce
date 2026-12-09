@@ -1,0 +1,771 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SÉVRE — Modern Luxury Fashion</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="60711e92df48595c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1B1B',
+        'light-on-primary-container': '#858383',
+        'light-secondary': '#6C5B4D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F2DCCA',
+        'light-on-secondary-container': '#706051',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1C1B1A',
+        'light-on-tertiary-container': '#868381',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F1',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2E0',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#E0E3E3',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#C4C7C7',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F1F1EE',
+        'light-inverse-primary': '#C8C6C5',
+        'dark-primary': '#C8C6C5',
+        'dark-on-primary': '#313030',
+        'dark-primary-container': '#141414',
+        'dark-on-primary-container': '#807E7E',
+        'dark-secondary': '#D8C3B2',
+        'dark-on-secondary': '#3B2E22',
+        'dark-secondary-container': '#534437',
+        'dark-on-secondary-container': '#C6B1A1',
+        'dark-tertiary': '#CAC6C4',
+        'dark-on-tertiary': '#32302F',
+        'dark-tertiary-container': '#151413',
+        'dark-on-tertiary-container': '#817E7C',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2E0',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2E0',
+        'dark-surface-variant': '#444748',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+        'dark-inverse-surface': '#E3E2E0',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#5F5E5E',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-hover': '400ms',
+        'drawer-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Shared Navigation Shell -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="lg:hidden w-10 h-10 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[22px]">menu</span>
+          </button>
+          <a href="../home/Homepage.html" class="font-headline text-headline-md tracking-widest uppercase text-light-on-surface">
+            <span data-design-text-token="headline-md">SÉVRE</span>
+          </a>
+        </div>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
+          <a href="../home/Homepage.html" class="font-label text-label-md uppercase text-light-on-surface border-b border-light-primary pb-0.5">
+            <span data-design-text-token="label-md">Home</span>
+          </a>
+          <a href="../mens-collection/MensCollection.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Men</span>
+          </a>
+          <a href="../womens-collection/WomensCollection.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Women</span>
+          </a>
+          <a href="#new-arrivals" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">New Arrivals</span>
+          </a>
+          <a href="#private-sale" class="font-label text-label-md uppercase text-light-secondary hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Sale</span>
+          </a>
+          <a href="#about-sevre" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">About Us</span>
+          </a>
+          <a href="#footer-support" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button id="search-toggle-btn" type="button" aria-label="Search catalog" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">search</span>
+          </button>
+          <a href="../shopping-cart/ShoppingCart.html" aria-label="Shopping Bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+            <span id="nav-cart-count" class="absolute top-1 right-1 min-w-[16px] h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">2</span>
+          </a>
+          <a href="../checkout/Checkout.html" aria-label="Account and Checkout" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">person</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Inline Search Bar Drawer -->
+      <div id="search-bar-panel" class="hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-4 md:px-8 py-4">
+        <div class="max-w-3xl mx-auto flex items-center gap-3">
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant">search</span>
+          <input id="global-search-input" type="search" placeholder="Search wool coats, silk dresses, cashmere knitwear..." class="flex-1 bg-transparent border-none text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+          <button id="search-close-btn" type="button" aria-label="Close search" class="w-8 h-8 flex items-center justify-center text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+        <div id="global-search-results" class="max-w-3xl mx-auto mt-3 hidden grid-cols-1 sm:grid-cols-3 gap-4 pt-3 border-t border-light-outline-variant"></div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- 1. Hero Section -->
+      <section class="relative w-full min-h-[560px] lg:min-h-[640px] flex items-center bg-light-surface-container-high overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdRvWrcGu6UA2n0tMVKRUBYKnokXSHG15nCBA3uZVaio4dKPgyt3Jjw-mrdIL3IEqwaBllXRlf1mzHS1o3g_uTaY9LWioillRBvPrjjFgpLwzax4J3661KRqEQPo1ip5h8wKAGKrmZd4YP1wmUNEvBhQ_bNmjgmJwEO9BtUruqdBn--Pj-dUChN5IY0IdbXlUcq_JFcqnbmyvzm_aeonMpOQPq00E_G4XrV0O_m5AP17fgUwxwZd0" alt="SÉVRE Autumn Winter Collection" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="3e48e1e9058cd686===../../images/hero_editorial.jpg">
+        <div class="absolute inset-0 bg-gradient-to-r from-light-surface/90 via-light-surface/60 to-transparent"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 md:px-8 w-full py-16">
+          <div class="max-w-xl flex flex-col gap-6">
+            <p class="font-label text-label-md uppercase tracking-widest text-light-secondary">
+              <span data-design-text-token="label-md">Autumn / Winter Atelier</span>
+            </p>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              <span data-design-text-token="display-lg">Discover Your Style</span>
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-md">
+              <span data-design-text-token="body-lg">Elevate Your Everyday Fashion with architectural silhouettes, natural fibers, and timeless monochrome tailoring.</span>
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="../mens-collection/MensCollection.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-8 py-3.5 rounded-none uppercase transition-colors duration-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Men</span>
+              </a>
+              <a href="../womens-collection/WomensCollection.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-light-surface-container-lowest text-light-on-surface border border-light-primary px-8 py-3.5 rounded-none uppercase transition-colors duration-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Women</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Featured Collections -->
+      <section class="max-w-7xl mx-auto px-4 md:px-8 py-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <h2 class="font-headline text-headline-lg text-light-on-surface">
+              <span data-design-text-token="headline-lg">Featured Collections</span>
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">
+              <span data-design-text-token="body-md">Curated capsules crafted from Italian wool, organic poplin, and brushed cashmere.</span>
+            </p>
+          </div>
+          <a href="../womens-collection/WomensCollection.html" class="font-label text-label-md uppercase text-light-on-surface border-b border-light-primary pb-1 self-start md:self-auto">
+            <span data-design-text-token="label-md">Explore All Capsules</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <a href="../womens-collection/WomensCollection.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden transition-colors duration-state-change hover:border-light-primary">
+            <div class="aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1poRKzjLRXdgduE4jblu4YJNKvCnZ-QTobI4A9s-uAAr2LwoQd4F8JHXxtoCfuvoucrTjP3Tjw_jyRI30rPzOYjRCQ0MKdRoLFB39hOzziH5hjsnRIK5cVsEIi8vRPu4-J-m66YrS2B5e1TfcgaaCGvg_f30m5W8mXlmCzHMMeQUBh04728O745se0b7nIrgsaBv38v1ZQs6gFuspSJGMrNtkc7n7460mLnyL-AJ6KIxELA0o1kI216hs6caa" alt="Tailored Outerwear Capsule" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105" data-stitch-original-src="d5293755d88a1d48===../../images/collection_outerwear.jpg">
+            </div>
+            <div class="p-5 flex items-center justify-between">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">Tailored Outerwear</span></h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Double-faced wool &amp; trench silhouettes</span></p>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="../mens-collection/MensCollection.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden transition-colors duration-state-change hover:border-light-primary">
+            <div class="aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEWo39ZkR8gkX_o7eOyMnXR_NtUjmUwf5bAHhVSUbfkz4ZEB4SgrT9m9EtWrQjgDiY5PqZn92J80i1ZEfXLbb3UCJGZRKIOW9hfH4L_sEE-InVF2vOgAn7UUmwyCTZM2G7Nsyl42vttmvg-SGfXanRsQPqD7Xbra6mehi9aUK09rbFyVC7J_fbA7jJaokZldyYZu4CaEraXN5mlu4Oj2jN7xR4kzPILl59VGzk-NsjFqoFWKnmVwbdNaQamZo" alt="Cashmere Knitwear Edit" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105" data-stitch-original-src="9f99b424b9f6f590===../../images/collection_knitwear.jpg">
+            </div>
+            <div class="p-5 flex items-center justify-between">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">Monochrome Knitwear</span></h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Grade-A Mongolian cashmere &amp; merino</span></p>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface">arrow_forward</span>
+            </div>
+          </a>
+
+          <a href="../womens-collection/WomensCollection.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden transition-colors duration-state-change hover:border-light-primary">
+            <div class="aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3-66xMqllfOjgejpls_oD8nMi9Cxm4GxYwoRfM8H9piooxiqCiE8x0SLLtjo0IAC6mJqD137OQXsJzyXyejHBncSoi9fqguS6q4V1EvapuX2YINVAPGPOBxOqtBjba_kRPt-q-x09Fmr-TiY8tMzjswWMcy-iOUPHC3hXtMoekstyjdq9oIIEaCVLffAZpyCKB_GNfejaMm7E6I0TxNjmoCyhny_EwKSqcYGQEOC603R25LI" alt="Evening Silk Edit" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105" data-stitch-original-src="9c2e82d5795fce75===../../images/women_dress.jpg">
+            </div>
+            <div class="p-5 flex items-center justify-between">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">Evening &amp; Silk Edit</span></h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Fluid champagne bias-cut dresses</span></p>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface">arrow_forward</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 3. New Arrivals -->
+      <section id="new-arrivals" class="bg-light-surface-container-low py-16 border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+              <h2 class="font-headline text-headline-lg text-light-on-surface">
+                <span data-design-text-token="headline-lg">New Arrivals</span>
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-1">
+                <span data-design-text-token="body-md">Freshly landed seasonal pieces for men and women.</span>
+              </p>
+            </div>
+            <div class="flex items-center gap-4">
+              <button type="button" data-filter-tab="all" class="arrival-tab font-label text-label-md uppercase pb-1 border-b-2 border-light-primary text-light-on-surface">All</button>
+              <button type="button" data-filter-tab="women" class="arrival-tab font-label text-label-md uppercase pb-1 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">Women</button>
+              <button type="button" data-filter-tab="men" class="arrival-tab font-label text-label-md uppercase pb-1 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">Men</button>
+            </div>
+          </div>
+
+          <div id="new-arrivals-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Special Discount Banner -->
+      <section id="private-sale" class="bg-light-primary text-light-on-primary py-14">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+          <div class="flex flex-col gap-3 max-w-xl">
+            <span class="inline-block self-start bg-light-secondary-container text-light-on-secondary-container px-3 py-1 font-label text-label-sm uppercase">
+              <span data-design-text-token="label-sm">Seasonal Archive Offer</span>
+            </span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-primary">
+              <span data-design-text-token="display-md">Up to 30% Off Selected Tailoring</span>
+            </h2>
+            <p class="font-body text-body-md text-light-inverse-primary">
+              <span data-design-text-token="body-md">Complimentary express shipping on orders over PKR 25,000. Use code ATELIER30 at checkout.</span>
+            </p>
+          </div>
+          <div class="flex items-center gap-4">
+            <a href="../womens-collection/WomensCollection.html" class="bg-light-surface-container-lowest text-light-on-surface px-7 py-3.5 font-label text-label-lg uppercase hover:bg-light-secondary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Shop Archive Sale</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Trending & Best-Selling Products -->
+      <section class="max-w-7xl mx-auto px-4 md:px-8 py-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <h2 class="font-headline text-headline-lg text-light-on-surface">
+              <span data-design-text-token="headline-lg">Trending &amp; Best Sellers</span>
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">
+              <span data-design-text-token="body-md">Most-loved wardrobe foundations selected by our global community.</span>
+            </p>
+          </div>
+          <div class="flex items-center gap-6">
+            <button type="button" data-showcase="trending" class="showcase-tab font-label text-label-md uppercase pb-1 border-b-2 border-light-primary text-light-on-surface">Trending Now</button>
+            <button type="button" data-showcase="bestsellers" class="showcase-tab font-label text-label-md uppercase pb-1 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">Best Sellers</button>
+          </div>
+        </div>
+
+        <div id="showcase-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- 6. Customer Testimonials & About Snippet -->
+      <section id="about-sevre" class="bg-light-surface-container-low border-t border-light-outline-variant py-16">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+          <div class="mb-10 max-w-xl">
+            <h2 class="font-headline text-headline-lg text-light-on-surface">
+              <span data-design-text-token="headline-lg">Client Perspectives</span>
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">
+              <span data-design-text-token="body-md">Verified reviews from clients wearing SÉVRE across Paris, London, and New York.</span>
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center gap-0.5 text-light-on-surface" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface text-pretty">
+                  “The drape on the champagne silk midi dress rivals couture houses at three times the price. Effortless from gallery opening to dinner.”
+                </p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant">
+                <p class="font-title text-title-md text-light-on-surface">Camille Moreau</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Paris — Verified Buyer</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center gap-0.5 text-light-on-surface" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface text-pretty">
+                  “Finally a heavyweight hoodie and wool cropped jacket that hold their architectural shape after months of daily wear.”
+                </p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant">
+                <p class="font-title text-title-md text-light-on-surface">Julian Vance</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">New York — Verified Buyer</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center gap-0.5 text-light-on-surface" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface text-pretty">
+                  “Express delivery arrived in 48 hours in plastic-free linen garment bags. The double-breasted blazer fits true to size.”
+                </p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant">
+                <p class="font-title text-title-md text-light-on-surface">Elena Lindqvist</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">London — Verified Buyer</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Newsletter Subscription -->
+      <section class="max-w-7xl mx-auto px-4 md:px-8 py-16">
+        <div class="bg-light-secondary-container p-8 md:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="max-w-lg flex flex-col gap-2">
+            <h2 class="font-headline text-headline-lg text-light-on-secondary-container">
+              <span data-design-text-token="headline-lg">Join the Private Atelier List</span>
+            </h2>
+            <p class="font-body text-body-md text-light-on-secondary-container">
+              <span data-design-text-token="body-md">Receive early access to seasonal lookbooks, archive drops, and 10% off your first order.</span>
+            </p>
+          </div>
+          <form id="newsletter-form" class="flex flex-col sm:flex-row items-stretch gap-3 w-full max-w-md">
+            <input id="newsletter-email" type="email" required placeholder="Enter your email address" class="flex-1 bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant rounded-none focus:border-light-primary focus:ring-0">
+            <button type="submit" class="bg-light-primary text-light-on-primary px-7 py-3 font-label text-label-lg uppercase hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Subscribe</span>
+            </button>
+          </form>
+        </div>
+        <p id="newsletter-feedback" class="hidden mt-3 font-body text-body-sm text-light-on-surface"></p>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="footer-support" class="bg-light-primary text-light-on-primary pt-16 pb-10 border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-light-primary-container">
+          <div class="flex flex-col gap-4">
+            <span class="font-headline text-headline-md tracking-widest uppercase">SÉVRE</span>
+            <p class="font-body text-body-sm text-light-inverse-primary max-w-xs">
+              Contemporary menswear and womenswear house dedicated to architectural tailoring and enduring natural fabrics.
+            </p>
+            <div class="flex items-center gap-4 pt-2">
+              <a href="#instagram" aria-label="Instagram" class="text-light-inverse-primary hover:text-light-on-primary font-label text-label-sm uppercase">IG</a>
+              <a href="#pinterest" aria-label="Pinterest" class="text-light-inverse-primary hover:text-light-on-primary font-label text-label-sm uppercase">PIN</a>
+              <a href="#tiktok" aria-label="TikTok" class="text-light-inverse-primary hover:text-light-on-primary font-label text-label-sm uppercase">TT</a>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <h3 class="font-label text-label-md uppercase text-light-on-primary">Navigation</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-sm text-light-inverse-primary">
+              <li><a href="../home/Homepage.html" class="hover:text-light-on-primary">Home</a></li>
+              <li><a href="../mens-collection/MensCollection.html" class="hover:text-light-on-primary">Men&#39;s Collection</a></li>
+              <li><a href="../womens-collection/WomensCollection.html" class="hover:text-light-on-primary">Women&#39;s Collection</a></li>
+              <li><a href="../shopping-cart/ShoppingCart.html" class="hover:text-light-on-primary">Shopping Bag</a></li>
+              <li><a href="../checkout/Checkout.html" class="hover:text-light-on-primary">Checkout</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <h3 class="font-label text-label-md uppercase text-light-on-primary">Categories</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-sm text-light-inverse-primary">
+              <li><a href="../mens-collection/MensCollection.html" class="hover:text-light-on-primary">Men — Jackets &amp; Tailoring</a></li>
+              <li><a href="../mens-collection/MensCollection.html" class="hover:text-light-on-primary">Men — Traditional Wear</a></li>
+              <li><a href="../womens-collection/WomensCollection.html" class="hover:text-light-on-primary">Women — Dresses &amp; Silk</a></li>
+              <li><a href="../womens-collection/WomensCollection.html" class="hover:text-light-on-primary">Women — Skirts &amp; Knitwear</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <h3 class="font-label text-label-md uppercase text-light-on-primary">Client Concierge</h3>
+            <p class="font-body text-body-sm text-light-inverse-primary">concierge@sevre.studio</p>
+            <p class="font-body text-body-sm text-light-inverse-primary">Mon–Fri, 09:00–18:00 CET</p>
+            <p class="font-body text-body-sm text-light-inverse-primary">Complimentary 30-day returns</p>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-sm text-light-inverse-primary">
+          <p>© 2026 SÉVRE Atelier. All rights reserved.</p>
+          <div class="flex items-center gap-6">
+            <a href="#privacy" class="hover:text-light-on-primary">Privacy Policy</a>
+            <a href="#terms" class="hover:text-light-on-primary">Terms &amp; Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Quick View Modal -->
+  <dialog id="quick-view-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 max-w-2xl w-full rounded-none backdrop:bg-light-primary/50">
+    <div id="quick-view-content" class="grid grid-cols-1 md:grid-cols-2">
+      <!-- Populated by JS -->
+    </div>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div id="toast-banner" class="hidden fixed bottom-6 right-6 z-50 bg-light-primary text-light-on-primary px-6 py-3.5 border border-light-outline-variant font-label text-label-md uppercase"></div>
+
+  <script data-stitch-original-script="d5293755d88a1d48===../../images/collection_outerwear.jpg|||1a8c3df1412adf80===../../images/men_jacket.jpg|||9c2e82d5795fce75===../../images/women_dress.jpg|||27c616e71652fe5c===../../images/men_shirt.jpg|||a92044df5b730681===../../images/women_blazer.jpg|||bae425a9da256f80===../../images/men_hoodie.jpg|||700b8b453d4ebae5===../../images/women_skirt.jpg|||abcc3d25e493b4c8===../../images/men_traditional.jpg|||d5293755d88a1d48===../../images/collection_outerwear.jpg|||27c616e71652fe5c===../../images/men_shirt.jpg">
+    const PRODUCTS = [
+      { id: 'w-coat-01', name: 'Double-Faced Wool Overcoat', gender: 'women', category: 'Jackets', price: 95000, originalPrice: 118000, rating: 4.9, reviews: 48, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB1poRKzjLRXdgduE4jblu4YJNKvCnZ-QTobI4A9s-uAAr2LwoQd4F8JHXxtoCfuvoucrTjP3Tjw_jyRI30rPzOYjRCQ0MKdRoLFB39hOzziH5hjsnRIK5cVsEIi8vRPu4-J-m66YrS2B5e1TfcgaaCGvg_f30m5W8mXlmCzHMMeQUBh04728O745se0b7nIrgsaBv38v1ZQs6gFuspSJGMrNtkc7n7460mLnyL-AJ6KIxELA0o1kI216hs6caa', sizes: ['XS','S','M','L'], colors: [{name:'Camel',hex:'#C8B9A6'},{name:'Obsidian',hex:'#141414'}], badge: 'New', trending: true, bestseller: true },
+      { id: 'm-jkt-01', name: 'Cropped Wool Atelier Jacket', gender: 'men', category: 'Jackets', price: 78500, originalPrice: null, rating: 4.8, reviews: 36, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCcc4oIxtUBG2J4pR96HjuXzRVa9eB0kpSEUa0r-HL7VgiPWeXeNJNHRTukko-wFj4rjEUnW2DqX06igkxRss3HRWjyRZ9bX95hCy11GMiHpiweo4evU37z-290G8k9w4P5r30FEJ0-5Ts01BmaLEBCvh4bWL9KbPXv91dlHwPEGD52TpqzRSm9TeKjyFWCYcLbMHS-aRIg_Rt5IAbpVsbW1YPH_0FnkPzT9WyBee3jurXSow', sizes: ['S','M','L','XL'], colors: [{name:'Obsidian',hex:'#141414'},{name:'Slate',hex:'#444748'}], badge: 'New', trending: true, bestseller: false },
+      { id: 'w-drs-01', name: 'Champagne Bias Silk Slip Dress', gender: 'women', category: 'Dresses', price: 58900, originalPrice: 72500, rating: 4.9, reviews: 64, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD3-66xMqllfOjgejpls_oD8nMi9Cxm4GxYwoRfM8H9piooxiqCiE8x0SLLtjo0IAC6mJqD137OQXsJzyXyejHBncSoi9fqguS6q4V1EvapuX2YINVAPGPOBxOqtBjba_kRPt-q-x09Fmr-TiY8tMzjswWMcy-iOUPHC3hXtMoekstyjdq9oIIEaCVLffAZpyCKB_GNfejaMm7E6I0TxNjmoCyhny_EwKSqcYGQEOC603R25LI', sizes: ['XS','S','M','L'], colors: [{name:'Champagne',hex:'#E8DCCF'},{name:'Noir',hex:'#141414'}], badge: '-19%', trending: true, bestseller: true },
+      { id: 'm-sht-01', name: 'Organic Cotton Poplin Overshirt', gender: 'men', category: 'Shirts', price: 37800, originalPrice: null, rating: 4.7, reviews: 29, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDgi1_YtNskIYA--w4XjnnT_qggzQ8JAYK_hwJCMt_j_2m8wB57tz7R27k_jagAq8MzsPNeS-TWXwO16sas2gwKZa6WSO_z7t2ML35v6nmPIY2-D4TdIcOng9LPo2NS5hko_xAKRx0FRNAKkOxvtznS9XR-jCcNSUxOMo5i3BdHmwLdk_g3pUJuWo190XNFKk56Ee2HF43P-kUtH5mcCXm_v3pEVMVoNXeJ2zPo3fSqL7J6', sizes: ['S','M','L','XL'], colors: [{name:'Ivory',hex:'#FAF9F6'},{name:'Charcoal',hex:'#313030'}], badge: 'New', trending: false, bestseller: true },
+      { id: 'w-blz-01', name: 'Structured Double-Breasted Blazer', gender: 'women', category: 'Jackets', price: 82500, originalPrice: null, rating: 4.9, reviews: 52, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDGbz1k9mW8MhiexKcMdYVH3JuXaHxClExpL9rKLiJBUibaM8SUfrYZEB4FwiAzF8nZl7mQF6XbSTc8afOYdWVSWhBQzUppnY2bY1zLTm1MK9zoh2IO7Ots0xFVlY6B3G3iQZmZjRhWxUpjP5k_iSiJ863Kq8-cfxb756nDPMBBbBGjYv0xysvwRXD5KruKIkdbW7nMke07oviMRgBf8Tz6PYfyCJNzznyhUduHyqWDGeoAI4HS', sizes: ['XS','S','M','L'], colors: [{name:'Obsidian',hex:'#141414'},{name:'Sand',hex:'#D8C3B2'}], badge: null, trending: true, bestseller: true },
+      { id: 'm-hd-01', name: 'Heavyweight Loopback Hoodie', gender: 'men', category: 'Hoodies', price: 40500, originalPrice: 49000, rating: 4.8, reviews: 41, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA24VpDQqU9GjE00XNYIFRlL8TxeTnUnsBv7IADC7dy5j4PfkMvA9PC9o3R7MgC-fyU-FPYclaOxWFLYUZOhqMo8NqKodYwq-VLmfByNjYujZATah03-ugX1oN6in9Ke-9gynwIikmAZkNdDcosdCKap62GxUmACGXg6qPHr1QnHKTZoikoFFzoW89uO2g2QIuSsjQhRwtRrcW1GzJfXY6pweIbeOsJP4ZP0PwVBXpycX3A7g', sizes: ['S','M','L','XL'], colors: [{name:'Stone',hex:'#C4C7C7'},{name:'Black',hex:'#141414'}], badge: '-17%', trending: false, bestseller: true },
+      { id: 'w-skt-01', name: 'Pleated Sand Midi Skirt', gender: 'women', category: 'Skirts', price: 46200, originalPrice: null, rating: 4.7, reviews: 23, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAwHtHJJ1aFP_YsBYbX-KNPZAaN_-XB_3y-KfPSusc8f7D8SMrVVUrcqwFvdZjfwCA8NsTzHyVTdFzpLWtwEf7PemOd1MA88IvmmWaFp1ut6pqueLhQ2YWvhtC9FQ1cyVhMzhy_Q2Z9w5zS1eXvuOeMElOxvzUyNd7Zw0C0p9sGSStiwj7Rzw5xCoNvGiegOvWFJJEt9lzZxP2uMx5GkHJcT97t76pY1L8Th2LUpGCnVockO7c', sizes: ['XS','S','M','L'], colors: [{name:'Sand',hex:'#D8C3B2'},{name:'Black',hex:'#141414'}], badge: 'New', trending: true, bestseller: false },
+      { id: 'm-trd-01', name: 'Linen Mandarin Collar Kurta', gender: 'men', category: 'Traditional Wear', price: 51800, originalPrice: null, rating: 4.9, reviews: 19, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDIZv9oN6O0r7r2MGlir3ojpR76KLn-n_hcSwM7ATlDnAsflHK_5Fhkr3RrrX0kwo83KNDlHcAos_3d7gBCyj68hC0eNPiNQoRnf5gDswq8V-ICFCsPi6mhQYAEqu0zLwY55PBsga3amo2q9B7ZHjeOMg1MqD7-mUGdyEtdyAOlxuVciiZp8AKSP7K7w2KG5eWI6EJjvzN5iLtKhWf0IoWdBKSzY4tJZV7CeoQnjjti6wWc_ZwEGtJB', sizes: ['S','M','L','XL'], colors: [{name:'Cream',hex:'#F4F3F1'},{name:'Taupe',hex:'#6C5B4D'}], badge: null, trending: false, bestseller: false }
+    ];
+
+    function formatPKR(n) { return 'PKR ' + Number(n).toLocaleString('en-PK'); }
+
+    function getStore(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) { return fallback; }
+    }
+    function setStore(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+    }
+
+    let cart = getStore('sevre_cart_pkr', [
+      { id: 'w-coat-01', name: 'Double-Faced Wool Overcoat', price: 95000, size: 'M', color: 'Camel', qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB1poRKzjLRXdgduE4jblu4YJNKvCnZ-QTobI4A9s-uAAr2LwoQd4F8JHXxtoCfuvoucrTjP3Tjw_jyRI30rPzOYjRCQ0MKdRoLFB39hOzziH5hjsnRIK5cVsEIi8vRPu4-J-m66YrS2B5e1TfcgaaCGvg_f30m5W8mXlmCzHMMeQUBh04728O745se0b7nIrgsaBv38v1ZQs6gFuspSJGMrNtkc7n7460mLnyL-AJ6KIxELA0o1kI216hs6caa' },
+      { id: 'm-sht-01', name: 'Organic Cotton Poplin Overshirt', price: 37800, size: 'L', color: 'Ivory', qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDgi1_YtNskIYA--w4XjnnT_qggzQ8JAYK_hwJCMt_j_2m8wB57tz7R27k_jagAq8MzsPNeS-TWXwO16sas2gwKZa6WSO_z7t2ML35v6nmPIY2-D4TdIcOng9LPo2NS5hko_xAKRx0FRNAKkOxvtznS9XR-jCcNSUxOMo5i3BdHmwLdk_g3pUJuWo190XNFKk56Ee2HF43P-kUtH5mcCXm_v3pEVMVoNXeJ2zPo3fSqL7J6' }
+    ]);
+    let wishlist = getStore('sevre_wishlist', []);
+
+    function showToast(msg) {
+      const el = document.getElementById('toast-banner');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+    }
+
+    function updateCartBadge() {
+      const count = cart.reduce((acc, item) => acc + item.qty, 0);
+      document.getElementById('nav-cart-count').textContent = count;
+    }
+
+    function addToCart(productId, size, color) {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) return;
+      const chosenSize = size || p.sizes[1] || p.sizes[0];
+      const chosenColor = color || p.colors[0].name;
+      const existing = cart.find(x => x.id === p.id && x.size === chosenSize && x.color === chosenColor);
+      if (existing) { existing.qty += 1; }
+      else { cart.push({ id: p.id, name: p.name, price: p.price, size: chosenSize, color: chosenColor, qty: 1, img: p.img }); }
+      setStore('sevre_cart_pkr', cart);
+      updateCartBadge();
+      showToast('Added ' + p.name + ' (' + chosenSize + ') to Bag');
+    }
+
+    function toggleWishlist(productId) {
+      const idx = wishlist.indexOf(productId);
+      if (idx >= 0) { wishlist.splice(idx, 1); showToast('Removed from Wishlist'); }
+      else { wishlist.push(productId); showToast('Saved to Wishlist'); }
+      setStore('sevre_wishlist', wishlist);
+      renderGrids();
+    }
+
+    function openQuickView(productId) {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) return;
+      const modal = document.getElementById('quick-view-modal');
+      const box = document.getElementById('quick-view-content');
+      box.innerHTML = `
+        <div class="bg-light-surface-container-low aspect-[3/4]">
+          <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6 flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <p class="font-label text-label-sm uppercase text-light-on-surface-variant">${p.category}</p>
+                <h3 class="font-headline text-headline-md text-light-on-surface mt-1">${p.name}</h3>
+              </div>
+              <button type="button" onclick="document.getElementById('quick-view-modal').close()" aria-label="Close" class="w-8 h-8 flex items-center justify-center hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[20px]">close</span>
+              </button>
+            </div>
+            <div class="flex items-center gap-3 tabular-nums">
+              <span class="font-title text-title-lg text-light-on-surface">${formatPKR(p.price)}</span>
+              ${p.originalPrice ? `<span class="font-body text-body-md text-light-on-surface-variant line-through">${formatPKR(p.originalPrice)}</span>` : ''}
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Tailored in limited seasonal quantities with natural-fiber lining and clean minimalist seams.</p>
+            <div>
+              <p class="font-label text-label-sm uppercase text-light-on-surface mb-2">Select Size</p>
+              <div class="flex flex-wrap gap-2" id="qv-sizes">
+                ${p.sizes.map((s, i) => `<button type="button" data-qv-size="${s}" class="qv-size-btn px-3.5 py-1.5 border ${i===1 ? 'border-light-primary bg-light-primary text-light-on-primary' : 'border-light-outline-variant text-light-on-surface'} font-label text-label-sm">${s}</button>`).join('')}
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-2 pt-4 border-t border-light-outline-variant">
+            <button type="button" id="qv-add-btn" class="w-full bg-light-primary text-light-on-primary py-3 font-label text-label-lg uppercase hover:bg-light-primary-container">Add to Bag</button>
+            <a href="../product-details/ProductDetails.html?id=${p.id}" class="w-full text-center border border-light-outline-variant py-2.5 font-label text-label-md uppercase text-light-on-surface hover:bg-light-surface-container">View Full Details</a>
+          </div>
+        </div>
+      `;
+      let selectedSize = p.sizes[1] || p.sizes[0];
+      box.querySelectorAll('.qv-size-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedSize = btn.dataset.qvSize;
+          box.querySelectorAll('.qv-size-btn').forEach(b => {
+            b.className = 'qv-size-btn px-3.5 py-1.5 border border-light-outline-variant text-light-on-surface font-label text-label-sm';
+          });
+          btn.className = 'qv-size-btn px-3.5 py-1.5 border border-light-primary bg-light-primary text-light-on-primary font-label text-label-sm';
+        });
+      });
+      box.querySelector('#qv-add-btn').addEventListener('click', () => {
+        addToCart(p.id, selectedSize, p.colors[0].name);
+        modal.close();
+      });
+      modal.showModal();
+    }
+
+    function productCardHTML(p) {
+      const wished = wishlist.includes(p.id);
+      return `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between h-full">
+          <div>
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <a href="../product-details/ProductDetails.html?id=${p.id}" class="block w-full h-full">
+                <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+              </a>
+              ${p.badge ? `<span class="absolute top-3 left-3 bg-light-primary text-light-on-primary px-2.5 py-1 font-label text-label-sm uppercase">${p.badge}</span>` : ''}
+              <button type="button" onclick="toggleWishlist('${p.id}')" aria-label="Save to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest/90 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-lowest">
+                <span class="material-symbols-outlined text-[18px]" ${wished ? 'style="font-variation-settings: \'FILL\' 1;"' : ''}>favorite</span>
+              </button>
+              <button type="button" onclick="openQuickView('${p.id}')" class="absolute bottom-3 left-3 right-3 bg-light-surface-container-lowest/95 text-light-on-surface py-2 font-label text-label-sm uppercase opacity-0 group-hover:opacity-100 transition-opacity duration-state-change border border-light-outline-variant">
+                Quick View
+              </button>
+            </div>
+
+            <div class="p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-body text-body-sm text-light-on-surface-variant">${p.category}</span>
+                <span class="inline-flex items-center gap-1 font-body text-body-sm text-light-on-surface tabular-nums">
+                  <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>${p.rating}
+                </span>
+              </div>
+              <a href="../product-details/ProductDetails.html?id=${p.id}" class="font-title text-title-md text-light-on-surface hover:underline">${p.name}</a>
+              <div class="flex items-center gap-2 tabular-nums">
+                <span class="font-body text-body-md font-semibold text-light-on-surface">${formatPKR(p.price)}</span>
+                ${p.originalPrice ? `<span class="font-body text-body-sm text-light-on-surface-variant line-through">${formatPKR(p.originalPrice)}</span>` : ''}
+              </div>
+              <div class="flex items-center justify-between pt-1">
+                <div class="flex items-center gap-1.5">
+                  ${p.colors.map(c => `<span title="${c.name}" class="w-3.5 h-3.5 rounded-full border border-light-outline-variant" style="background-color:${c.hex}"></span>`).join('')}
+                </div>
+                <span class="font-body text-body-sm text-light-on-surface-variant">${p.sizes.join(' · ')}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 pt-0">
+            <button type="button" onclick="addToCart('${p.id}')" class="w-full bg-light-primary text-light-on-primary py-2.5 font-label text-label-md uppercase hover:bg-light-primary-container transition-colors duration-state-change">
+              Add to Bag
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    let activeArrivalFilter = 'all';
+    let activeShowcaseTab = 'trending';
+
+    function renderGrids() {
+      const arrivals = PRODUCTS.filter(p => activeArrivalFilter === 'all' || p.gender === activeArrivalFilter).slice(0, 4);
+      document.getElementById('new-arrivals-grid').innerHTML = arrivals.map(productCardHTML).join('');
+
+      const showcase = PRODUCTS.filter(p => activeShowcaseTab === 'trending' ? p.trending : p.bestseller).slice(0, 4);
+      document.getElementById('showcase-grid').innerHTML = showcase.map(productCardHTML).join('');
+    }
+
+    document.querySelectorAll('.arrival-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeArrivalFilter = btn.dataset.filterTab;
+        document.querySelectorAll('.arrival-tab').forEach(b => {
+          b.className = 'arrival-tab font-label text-label-md uppercase pb-1 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface';
+        });
+        btn.className = 'arrival-tab font-label text-label-md uppercase pb-1 border-b-2 border-light-primary text-light-on-surface';
+        renderGrids();
+      });
+    });
+
+    document.querySelectorAll('.showcase-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeShowcaseTab = btn.dataset.showcase;
+        document.querySelectorAll('.showcase-tab').forEach(b => {
+          b.className = 'showcase-tab font-label text-label-md uppercase pb-1 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface';
+        });
+        btn.className = 'showcase-tab font-label text-label-md uppercase pb-1 border-b-2 border-light-primary text-light-on-surface';
+        renderGrids();
+      });
+    });
+
+    // Search bar logic
+    const searchPanel = document.getElementById('search-bar-panel');
+    document.getElementById('search-toggle-btn').addEventListener('click', () => {
+      searchPanel.classList.toggle('hidden');
+      if (!searchPanel.classList.contains('hidden')) document.getElementById('global-search-input').focus();
+    });
+    document.getElementById('search-close-btn').addEventListener('click', () => searchPanel.classList.add('hidden'));
+    document.getElementById('global-search-input').addEventListener('input', (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      const resEl = document.getElementById('global-search-results');
+      if (!q) { resEl.classList.add('hidden'); resEl.classList.remove('grid'); return; }
+      const matches = PRODUCTS.filter(p => p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q)).slice(0, 3);
+      resEl.classList.remove('hidden');
+      resEl.classList.add('grid');
+      resEl.innerHTML = matches.length ? matches.map(m => `
+        <a href="../product-details/ProductDetails.html?id=${m.id}" class="flex items-center gap-3 p-2 hover:bg-light-surface-container">
+          <img src="${m.img}" alt="${m.name}" class="w-12 h-16 object-cover bg-light-surface-container-low">
+          <div>
+            <p class="font-title text-title-md text-light-on-surface">${m.name}</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">${formatPKR(m.price)}</p>
+          </div>
+        </a>
+      `).join('') : '<p class="font-body text-body-sm text-light-on-surface-variant col-span-3">No garments match your query.</p>';
+    });
+
+    // Newsletter
+    document.getElementById('newsletter-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('newsletter-email').value;
+      const fb = document.getElementById('newsletter-feedback');
+      fb.textContent = 'Welcome to SÉVRE Atelier. Your 10% privilege code has been sent to ' + email + '.';
+      fb.classList.remove('hidden');
+      document.getElementById('newsletter-email').value = '';
+    });
+
+    updateCartBadge();
+    renderGrids();
+  </script>
+
+
+</body></html>
